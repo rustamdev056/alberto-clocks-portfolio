@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse vintage, luxury and smart watches, or explore Alberto Watch Company's repair and appraisal services.">
+  <title>Alberto Watch Company</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap masthead">
+      <a href="#home" class="brand">
+        <span class="clock" aria-hidden="true"><i></i></span>
+        <span>Alberto <small>WATCH COMPANY</small></span>
+      </a>
+      <div class="header-right">
+        <span class="visits" title="Visits recorded in this browser"><span class="dot"></span> Visits <strong id="visit-count">1</strong></span>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      </div>
+    </div>
+    <nav id="navigation" class="wrap nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#products">Products</a><a href="#prices">Price List</a>
+      <a href="#technology">Technology</a><a href="#gallery">Gallery</a><a href="#stores">Store Locator</a><a href="#support">Support</a><a href="#about">About Us</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page" id="home">
+      <div class="hero">
+        <div class="hero-inner wrap">
+          <div class="hero-copy">
+            <h1>Find a watch<br>worth keeping.</h1>
+            <p>Explore vintage, luxury and smart watches. Bring the ones you already love to our workshop for repair or appraisal.</p>
+            <a class="button gold" href="#products">Shop the collection</a>
+          </div>
+        </div>
+      </div>
+      <div class="wrap content">
+        <div class="section-head"><h2>Explore the collection</h2><a class="text-link" href="#prices">View the price list</a></div>
+        <div class="grid collections">
+          <a href="#products/vintage"><img src="images/vintage-1.webp" alt=""><span>Vintage</span></a>
+          <a href="#products/luxury"><img src="images/luxury-1.webp" alt=""><span>Luxury</span></a>
+          <a href="#products/smart"><img src="images/smart-1.webp" alt=""><span>Smart Watches</span></a>
+        </div>
+        <div class="service">
+          <img src="images/gallery-1.webp" alt="Watchmaker at the repair bench" loading="lazy">
+          <div><h2>At the workbench</h2><p>From a strap replacement to a full movement service, find out what to bring and how long a repair takes.</p><a class="text-link" href="#support">Explore watch services</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page wrap content" id="products" hidden>
+      <h1>Watch collection</h1>
+      <p class="intro">Browse the collection by style and open a watch to see its details.</p>
+      <nav class="filters" aria-label="Product lines">
+        <a href="#products">All watches</a><a href="#products/vintage">Vintage</a><a href="#products/luxury">Luxury</a><a href="#products/smart">Smart Watches</a>
+      </nav>
+      <p id="catalog-status" role="status"></p>
+      <div id="watch-grid" class="grid"></div>
+    </section>
+
+    <section class="page wrap content" id="prices" hidden>
+      <h1>Price List</h1><p class="intro">All catalog prices in US dollars.</p>
+      <p id="price-status" role="status"></p>
+      <table><thead><tr><th scope="col">Watch</th><th scope="col">Collection</th><th scope="col">Price (USD)</th></tr></thead><tbody id="price-rows"></tbody></table>
+    </section>
+
+    <section class="page wrap content" id="technology" hidden>
+      <h1>Watch technology</h1><p class="intro">How watches and clocks keep time, from springs to sensors.</p>
+      <div class="grid">
+        <article class="panel"><h2>Mechanical movements</h2><p>A wound spring powers the gear train. Automatic watches wind the spring as you move your wrist.</p></article>
+        <article class="panel"><h2>Quartz</h2><p>A circuit uses the steady vibration of a quartz crystal to keep time in many watches, wall clocks and alarm clocks.</p></article>
+        <article class="panel"><h2>Solar charging</h2><p>Citizen Eco-Drive watches collect light through the dial and store it in a rechargeable cell.</p></article>
+        <article class="panel"><h2>Pendulum clocks</h2><p>A pendulum swings at a steady rate while the escapement lets the gears advance one step at a time.</p></article>
+        <article class="panel"><h2>Smart sensors</h2><p>Depending on the model, optical sensors track heart rate, accelerometers count steps and GPS records a route.</p></article>
+        <article class="panel"><h2>Watch crystals</h2><p>The clear cover protects the dial. Sapphire resists scratches, while acrylic can often be polished after light wear.</p></article>
+      </div>
+    </section>
+
+    <section class="page wrap content" id="gallery" hidden>
+      <h1>Gallery</h1><p class="intro">A closer look at the workshop and collection.</p>
+      <div class="grid gallery">
+        <button type="button"><img src="images/gallery-1.webp" alt="The watchmaker’s bench" loading="lazy"></button>
+        <button type="button"><img src="images/gallery-2.webp" alt="Inside a mechanical movement" loading="lazy"></button>
+        <button type="button"><img src="images/gallery-3.webp" alt="Watches in the showroom" loading="lazy"></button>
+        <button type="button"><img src="images/gallery-4.webp" alt="Vintage watches and pocket watches" loading="lazy"></button>
+        <button type="button"><img src="images/gallery-5.webp" alt="A watch on the wrist" loading="lazy"></button>
+        <button type="button"><img src="images/gallery-6.webp" alt="Smartwatch display" loading="lazy"></button>
+      </div>
+    </section>
+
+    <section class="page wrap content" id="stores" hidden>
+      <h1>Store Locator</h1><p class="intro">Sample branch locations and opening hours for this demo.</p>
+      <div class="grid">
+        <article class="panel"><h2>Springfield</h2><p>45 Market Street<br>Springfield, IL 62701</p><p>Monday–Saturday, 10 am–7 pm</p><a href="tel:+12175550142">+1 217 555 0142</a></article>
+        <article class="panel"><h2>Chicago</h2><p>218 Lake Avenue<br>Chicago, IL 60601</p><p>Monday–Saturday, 10 am–8 pm</p><a href="tel:+13125550176">+1 312 555 0176</a></article>
+        <article class="panel"><h2>St. Louis</h2><p>90 Grand Boulevard<br>St. Louis, MO 63101</p><p>Tuesday–Sunday, 11 am–7 pm</p><a href="tel:+13145550119">+1 314 555 0119</a></article>
+      </div>
+    </section>
+
+    <section class="page wrap content" id="support" hidden>
+      <h1>Support</h1><p class="intro">Watch repairs, appraisals and warranty questions.</p>
+      <div class="faq">
+        <details><summary>How long does a repair take?</summary><p>Allow a day for a battery or strap replacement. A full movement service usually takes two to three weeks.</p></details>
+        <details><summary>What should I bring for an appraisal?</summary><p>Bring the watch and any receipts, service records, original box or papers you have. An appraisal includes a written valuation.</p></details>
+        <details><summary>Do watches come with a warranty?</summary><p>For this demo catalog, new watches carry a two-year warranty and vintage watches carry six months of coverage.</p></details>
+      </div>
+      <a class="text-link" href="#contact">Contact the shop</a>
+    </section>
+
+    <section class="page wrap content" id="about" hidden>
+      <h1>About Us</h1>
+      <div class="service about">
+        <img src="images/about-shop.webp" alt="Alberto’s watch shop storefront" loading="lazy">
+        <div><h2>Alberto Watch Company</h2><p>Alberto is a full-service watch repair, appraisal and retail store. The collection ranges from vintage mechanical watches to luxury and connected timepieces.</p>
+          <address>45 Market Street, Springfield, IL 62701<br><a href="tel:+12175550142">+1 217 555 0142</a><br><a href="mailto:info@albertowatch.example">info@albertowatch.example</a></address>
+        </div>
+      </div>
+    </section>
+
+    <section class="page wrap content" id="contact" hidden>
+      <h1>Contact Us</h1>
+      <article class="panel contact"><h2>Springfield shop</h2><p>Demo contact information</p>
+        <address>45 Market Street<br>Springfield, IL 62701<br><a href="tel:+12175550142">+1 217 555 0142</a><br><a href="mailto:info@albertowatch.example">info@albertowatch.example</a></address>
+        <p>Monday–Saturday, 10 am–7 pm</p>
+      </article>
+    </section>
+
+    <section class="page wrap content" id="sitemap" hidden>
+      <h1>Site Map</h1>
+      <ul class="site-map">
+        <li><a href="#home">Home</a></li><li><a href="#products">Products</a>
+          <ul><li><a href="#products/vintage">Vintage</a></li><li><a href="#products/luxury">Luxury</a></li><li><a href="#products/smart">Smart Watches</a></li></ul>
+        </li>
+        <li><a href="#prices">Price List</a></li><li><a href="#technology">Technology</a></li><li><a href="#gallery">Gallery</a></li>
+        <li><a href="#stores">Store Locator</a></li><li><a href="#support">Support</a></li><li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li><li><a href="#sitemap">Site Map</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><a class="footer-brand" href="#home">Alberto Watch Company</a><p>Watch retail, repair and appraisal</p></div>
+      <nav aria-label="Footer navigation"><a href="#gallery">Gallery</a><a href="#about">About Us</a><a href="#contact">Contact Us</a><a href="#sitemap">Site Map</a></nav>
+    </div>
+  </footer>
+  <div class="ticker">
+    <button id="ticker-button" type="button" aria-label="Pause ticker" title="Pause ticker">Pause</button>
+    <div class="ticker-window">
+      <div class="ticker-track"><span id="ticker-text"></span><span id="ticker-copy" aria-hidden="true"></span></div>
+    </div>
+    <button id="location-button" type="button">Use my location</button>
+  </div>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+    <img id="detail-image" alt="">
+    <div class="detail-copy"><h2 id="detail-title"></h2><p id="detail-price"></p><p id="detail-description"></p></div>
+  </dialog>
+</body>
+</html>

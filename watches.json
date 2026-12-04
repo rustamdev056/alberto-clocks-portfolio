@@ -1,0 +1,74 @@
+[
+  {
+    "category": "vintage",
+    "name": "Heritage Hand-Wound 1962",
+    "price": 450,
+    "description": "Hand-wound mechanical movement, 34 mm steel case with a gold tone bezel, cream dial and brown leather strap. 42 hour power reserve.",
+    "image": "images/vintage-1.webp",
+    "alt": "Vintage hand-wound wristwatch from the 1960s with a round cream dial, thin black Roman numerals, a gold-toned case and a worn brown leather strap, lying on a dark wooden table with a soft blurred background"
+  },
+  {
+    "category": "vintage",
+    "name": "Bulova Archive Chronograph",
+    "price": 520,
+    "description": "Retro chronograph with two small sub-dials, black dial with white markings, stainless steel case and a stitched black leather band. Water resistant to 30 m.",
+    "image": "images/vintage-2.webp",
+    "alt": "Retro chronograph watch with a black dial, two small white sub-dials, a stainless steel round case and a stitched black leather strap, photographed from above on a light gray background"
+  },
+  {
+    "category": "vintage",
+    "name": "Brass Pocket Watch",
+    "price": 310,
+    "description": "Antique style open-face pocket watch in polished brass with a white enamel dial, black numerals and a 35 cm chain. Manual winding.",
+    "image": "images/vintage-3.webp",
+    "alt": "Antique brass pocket watch with a white enamel dial and black numbers, open lid, attached to a long thin chain, resting on an old open book on a wooden desk"
+  },
+  {
+    "category": "luxury",
+    "name": "Rolex Datejust 36 Steel",
+    "price": 8450,
+    "description": "Automatic movement, 36 mm oystersteel case, silver dial with date window at 3 o'clock, fluted bezel and jubilee bracelet. Water resistant to 100 m.",
+    "image": "images/luxury-1.webp",
+    "alt": "Silver luxury automatic wristwatch with a round silver dial, date window at three o'clock, fluted steel bezel and a metal jubilee bracelet, shown on a black glossy surface with soft reflections"
+  },
+  {
+    "category": "luxury",
+    "name": "Alberto Gold Skeleton Automatic",
+    "price": 3900,
+    "description": "Skeleton dial showing the moving gears, 18k gold plated case, sapphire crystal front and back, brown alligator pattern strap.",
+    "image": "images/luxury-2.webp",
+    "alt": "Gold skeleton wristwatch with an open dial where silver gears and springs are visible, gold-colored case, dark brown leather strap, close-up shot on a dark background"
+  },
+  {
+    "category": "luxury",
+    "name": "Alberto Diamond Bezel Ladies Watch",
+    "price": 5200,
+    "description": "Ladies 30 mm watch with small diamonds around the bezel, mother of pearl dial and a slim two tone steel and gold bracelet.",
+    "image": "images/luxury-3.webp",
+    "alt": "Ladies wristwatch with a small round mother of pearl dial, tiny diamonds around the bezel and a slim silver and gold bracelet, worn on a woman's wrist against a plain white background"
+  },
+  {
+    "category": "smart",
+    "name": "Michael Kors Access Smartwatch",
+    "price": 299,
+    "description": "Touchscreen smartwatch with a rose gold tone case, heart rate sensor, GPS, phone notifications and a two day battery.",
+    "image": "images/smart-1.webp",
+    "alt": "Rose gold smartwatch with a round touchscreen showing a digital watch face, metal link strap, front view on a pale pink background"
+  },
+  {
+    "category": "smart",
+    "name": "Citizen CZ Smart",
+    "price": 350,
+    "description": "Touchscreen smartwatch with a black case, black silicone strap, heart rate and sleep tracking, and an AMOLED display.",
+    "image": "images/smart-2.webp",
+    "alt": "Black smartwatch with a black silicone strap and a bright round screen showing a blue and white sports watch face, photographed on a gray stone surface"
+  },
+  {
+    "category": "smart",
+    "name": "Alberto Fit Band Smart Watch",
+    "price": 149,
+    "description": "Light fitness smartwatch with a square screen, step counter, heart rate, 7 day battery and a soft blue strap. Swim safe.",
+    "image": "images/smart-3.webp",
+    "alt": "Slim fitness smartwatch with a rectangular color screen showing step count and heart rate, soft blue rubber strap, lying on a green gym mat next to a pair of white earphones"
+  }
+]
